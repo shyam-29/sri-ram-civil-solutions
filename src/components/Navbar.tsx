@@ -21,7 +21,7 @@ const Navbar = () => {
       }`}
     >
       <div className="container mx-auto px-4 flex items-center justify-between h-16 md:h-20">
-        <a href="#home" className="flex items-center gap-2">
+        <a href="/#home" className="flex items-center gap-2">
           <div className="w-10 h-10 rounded bg-primary flex items-center justify-center">
             <span className="font-display font-bold text-primary-foreground text-lg">SR</span>
           </div>
@@ -40,7 +40,7 @@ const Navbar = () => {
           {links.map((link) => (
             <a
               key={link}
-              href={`#${link.toLowerCase()}`}
+              href={`/#${link.toLowerCase()}`}
               className="text-secondary-foreground/80 hover:text-primary transition-colors text-sm font-medium font-body"
             >
               {link}
@@ -70,7 +70,7 @@ const Navbar = () => {
           {links.map((link) => (
             <a
               key={link}
-              href={`#${link.toLowerCase()}`}
+              href={`/#${link.toLowerCase()}`}
               className="block px-6 py-3 text-secondary-foreground/80 hover:text-primary font-body text-sm"
               onClick={() => setMenuOpen(false)}
             >
